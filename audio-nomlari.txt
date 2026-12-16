@@ -1,0 +1,74 @@
+MP3 FAYL NOMLARI (har bir kasb uchun)
+Fayllarni GitHub'da 'audio' papkasiga yuklang. Nom aynan shunday, kichik harflar bilan bo'lsin.
+
+ 1. shifokor.mp3  —  Doktor
+ 2. hamshira.mp3  —  Hamshira
+ 3. farmatsevt.mp3  —  Farmatsevt
+ 4. stomatolog.mp3  —  Stomatolog
+ 5. oqituvchi.mp3  —  O‘qituvchi
+ 6. psixolog.mp3  —  Psixolog
+ 7. dasturchi.mp3  —  Dasturchi
+ 8. kiberxavfsizlik.mp3  —  Kiberxavfsizlik mutaxassisi
+ 9. elektrik.mp3  —  Elektrik
+10. payvandchi.mp3  —  Payvandchi
+11. arxitektor.mp3  —  Arxitektor
+12. quruvchi.mp3  —  Quruvchi
+13. agronom.mp3  —  Agronom
+14. veterinar.mp3  —  Veterinar
+15. oshpaz.mp3  —  Oshpaz
+16. tikuvchi.mp3  —  Tikuvchi-modelyer
+17. turizm-gidi.mp3  —  Turizm gidi
+18. huquqshunos.mp3  —  Huquqshunos
+19. qutqaruvchi.mp3  —  Qutqaruvchi (o‘t o‘chiruvchi)
+20. buxgalter.mp3  —  Buxgalter / Iqtisodchi
+21. marketolog.mp3  —  Marketolog
+22. jurnalist.mp3  —  Jurnalist
+23. dizayner.mp3  —  Grafik dizayner
+24. pilot.mp3  —  Uchuvchi (pilot)
+25. paramedik.mp3  —  Tez yordam xodimi (feldsher)
+26. laborant.mp3  —  Laborant
+27. fizioterapevt.mp3  —  Reabilitolog (fizioterapevt)
+28. koz-shifokori.mp3  —  Ko‘z shifokori (oftalmolog)
+29. tarbiyachi.mp3  —  Tarbiyachi (bog‘cha)
+30. sport-murabbiyi.mp3  —  Sport murabbiyi
+31. kutubxonachi.mp3  —  Kutubxonachi
+32. tarjimon.mp3  —  Tarjimon
+33. tarixchi.mp3  —  Tarixchi / arxeolog
+34. data-tahlilchi.mp3  —  Ma’lumotlar tahlilchisi
+35. ai-muhandis.mp3  —  Sun’iy intellekt muhandisi
+36. it-texnik.mp3  —  Kompyuter ustasi (IT-texnik)
+37. robototexnika.mp3  —  Robototexnika muhandisi
+38. gamedev.mp3  —  O‘yin ishlab chiquvchi
+39. avtomexanik.mp3  —  Avtomexanik
+40. santexnik.mp3  —  Santexnik
+41. duradgor.mp3  —  Duradgor
+42. haydovchi.mp3  —  Professional haydovchi
+43. geodezist.mp3  —  Geodezist
+44. poyezd-mashinisti.mp3  —  Poyezd mashinisti
+45. energetik.mp3  —  Muhandis-energetik
+46. bogbon.mp3  —  Bog‘bon (bog‘dorchilik)
+47. fermer.mp3  —  Fermer (chorvador)
+48. ekolog.mp3  —  Ekolog
+49. asalarichi.mp3  —  Asalarichi
+50. novvoy.mp3  —  Novvoy
+51. konditer.mp3  —  Konditer
+52. sartarosh.mp3  —  Sartarosh (stilist)
+53. mehmonxona.mp3  —  Mehmonxona administratori
+54. kulol.mp3  —  Kulol (sopol ustasi)
+55. zargar.mp3  —  Zargar
+56. kashtado-z.mp3  —  Kashtado‘z va hunarmand
+57. advokat.mp3  —  Advokat
+58. politsiya.mp3  —  Ichki ishlar xodimi
+59. bojxona.mp3  —  Bojxona xodimi
+60. harbiy.mp3  —  Harbiy xizmatchi
+61. fotograf.mp3  —  Fotograf va videograf
+62. musiqachi.mp3  —  Musiqachi
+63. aktyor.mp3  —  Aktyor
+64. rassom.mp3  —  Rassom
+65. yozuvchi.mp3  —  Yozuvchi
+66. blogger.mp3  —  Kontent yaratuvchi (blogger)
+67. bankir.mp3  —  Bank xodimi
+68. menejer.mp3  —  Savdo menejeri
+69. logist.mp3  —  Logist
+70. tadbirkor.mp3  —  Tadbirkor
+71. auditor.mp3  —  Auditor
